@@ -1,0 +1,10 @@
+.shell { display: grid; grid-template-columns: 220px minmax(0, 1fr); min-height: 100vh; }
+.nav { display: flex; flex-direction: column; gap: 4px; padding: 20px 12px; background: #123c36; color: #fff; }
+.nav a { color: #fff; padding: 8px 10px; border-radius: 6px; text-decoration: none; white-space: nowrap; }
+.nav a:global(.active) { background: #f2b632; color: #14201e; }
+.main { padding: 24px; }
+@media (max-width: 760px) {
+  .shell { display: block; }
+  .nav { flex-direction: row; overflow-x: auto; align-items: center; padding: 10px; }
+  .main { padding: 16px; }
+}
