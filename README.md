@@ -1,6 +1,6 @@
 # Shop Desk: E-Commerce Dashboard
 
-**Live URL:** add after deploying
+**Live URL:https://ecommerce-dashboard-nine-ruddy-67.vercel.app** add after deploying
 
 ## Features
 - Firebase email/password signup, login, logout and protected routes
